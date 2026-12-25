@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/SlightlyQT/DSA/tree/master/0130-surrounded-regions) |
 | [0207-course-schedule](https://github.com/SlightlyQT/DSA/tree/master/0207-course-schedule) |
 | [0785-is-graph-bipartite](https://github.com/SlightlyQT/DSA/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/SlightlyQT/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1254-number-of-closed-islands](https://github.com/SlightlyQT/DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/SlightlyQT/DSA/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/SlightlyQT/DSA/tree/master/0130-surrounded-regions) |
 | [0207-course-schedule](https://github.com/SlightlyQT/DSA/tree/master/0207-course-schedule) |
 | [0785-is-graph-bipartite](https://github.com/SlightlyQT/DSA/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/SlightlyQT/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1254-number-of-closed-islands](https://github.com/SlightlyQT/DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/SlightlyQT/DSA/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
@@ -85,10 +87,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/SlightlyQT/DSA/tree/master/0207-course-schedule) |
 | [0785-is-graph-bipartite](https://github.com/SlightlyQT/DSA/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/SlightlyQT/DSA/tree/master/0802-find-eventual-safe-states) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/SlightlyQT/DSA/tree/master/0207-course-schedule) |
+| [0802-find-eventual-safe-states](https://github.com/SlightlyQT/DSA/tree/master/0802-find-eventual-safe-states) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -146,4 +150,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SlightlyQT/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/SlightlyQT/DSA/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/SlightlyQT/DSA/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
